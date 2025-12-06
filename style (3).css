@@ -1,0 +1,42 @@
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+padding: 0;
+background: #f4f4f4;
+}
+header {
+background: #2d6a4f;
+color: white;
+padding: 20px;
+text-align: center;
+}
+nav a {
+color: white;
+margin: 0 15px;
+text-decoration: none;
+}
+.hero {
+background: #95d5b2;
+padding: 50px;
+text-align: center;
+}
+.content {
+padding: 40px;
+}
+.card-container {
+display: flex;
+gap: 20px;
+}
+.card {
+background: white;
+padding: 20px;
+border-radius: 10px;
+width: 30%;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+footer {
+background: #2d6a4f;
+color: white;
+text-align: center;
+padding: 10px;
+}
